@@ -1,0 +1,102 @@
+{
+  "sections": [
+    {
+      "title": "Start",
+      "pages": [
+        {
+          "path": "/",
+          "title": "Overview"
+        }
+      ]
+    },
+    {
+      "title": "Donors",
+      "pages": [
+        {
+          "path": "/donors",
+          "title": "Giving with CipherPhi"
+        },
+        {
+          "path": "/donors/sign-in",
+          "title": "Signing in"
+        },
+        {
+          "path": "/donors/calculator",
+          "title": "Working out your zakat"
+        },
+        {
+          "path": "/donors/give",
+          "title": "Giving a gift"
+        },
+        {
+          "path": "/donors/categories",
+          "title": "The 8 categories"
+        },
+        {
+          "path": "/donors/receipts",
+          "title": "Receipts and your gifts"
+        }
+      ]
+    },
+    {
+      "title": "Partners",
+      "pages": [
+        {
+          "path": "/partners",
+          "title": "For partners"
+        },
+        {
+          "path": "/partners/payout-address",
+          "title": "Your payout address"
+        },
+        {
+          "path": "/partners/payouts",
+          "title": "How payouts reach you"
+        }
+      ]
+    },
+    {
+      "title": "Approval signers",
+      "pages": [
+        {
+          "path": "/approvers",
+          "title": "For approval signers"
+        },
+        {
+          "path": "/approvers/sign-a-payout",
+          "title": "Signing a payout"
+        }
+      ]
+    },
+    {
+      "title": "How it works",
+      "pages": [
+        {
+          "path": "/how-it-works",
+          "title": "How funds move"
+        },
+        {
+          "path": "/how-it-works/stellar",
+          "title": "Stellar and the contracts"
+        },
+        {
+          "path": "/how-it-works/privacy",
+          "title": "Privacy"
+        }
+      ]
+    },
+    {
+      "title": "Help",
+      "pages": [
+        {
+          "path": "/faq",
+          "title": "Questions"
+        },
+        {
+          "path": "/glossary",
+          "title": "Glossary"
+        }
+      ]
+    }
+  ]
+}
