@@ -16,18 +16,18 @@ You cannot pay anyone else, and no single signer can pay alone.
 
 ## What you need
 
-- A Stellar wallet that holds your approval signer key, such as Varial (formerly Freighter), xBull, Albedo or Lobstr.
+- [Freighter](https://www.freighter.app), now named Varial, the browser wallet that holds your approval signer key. A Ledger works behind Freighter.
 - On testnet, your key is a test key.
 
 ## Signing in
 
 1. Open [admin.cipherphi.ch](https://admin.cipherphi.ch) and tap **Connect your wallet**.
-2. Choose your wallet. It asks you to sign a one-time challenge. This proves you hold the key, and nothing moves.
+2. Freighter asks you to share your address, then to sign a one-time challenge. This proves you hold the key, and nothing moves.
 3. The admin shows your seat at the top, for example "You sign for the Shariah authority seat".
 
 ![The admin sign-in](/images/admin-sign-in.png)
 
-If the admin says **This wallet is not an approval signer of the pool**, connect the wallet that holds your signer key.
+If the admin says **This wallet is not an approval signer of the pool**, switch Freighter to the account that holds your signer key. If it says Freighter is not installed, add it from [freighter.app](https://www.freighter.app) first.
 
 ## Your key stays with you
 
