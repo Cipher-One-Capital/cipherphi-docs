@@ -20,6 +20,14 @@ Write for donors, partners and Foundation signers, many of whom do not have Engl
 
 Plain Markdown: headings (`##`, `###`), paragraphs, **bold**, lists, tables, links and code. A link to another page uses its path, for example `[the 8 categories](/donors/categories)`. HTML tags are not shown, and the check refuses them.
 
+## Pictures
+
+1. Put the picture in `images/`, as a PNG under 1 MB, named in lower case with dashes, for example `images/donor-give.png`.
+2. Show it on its own line: `![The Give tab](/images/donor-give.png)`. The words in the brackets describe the picture for people who cannot see it, and the check refuses a picture without them.
+3. Every picture in `images/` must be shown on a page.
+
+Screenshots of the app are taken on a phone screen, 390 by 844 points at 2x. A picture of a test address or test data is fine; never show a real person's email or a real key.
+
 Check your change on your own computer with `node scripts/check.mjs`.
 
 ## Publishing
